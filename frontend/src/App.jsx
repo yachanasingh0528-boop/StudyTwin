@@ -7,7 +7,7 @@ import "./Theme.css";
 import ReactMarkdown from "react-markdown";
 import remarkGfm from "remark-gfm";
 
-const API = "http://localhost:5001/api";
+const API = "https://studytwin-backend-4xpn.onrender.com/api";
 
 const features = [
   ["🧠", "AI Learning Twin", "Personalized learning recommendations based on your performance."],
