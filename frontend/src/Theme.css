@@ -1,0 +1,316 @@
+
+/* STUDYTWIN AUTOMATIC SYSTEM THEME */
+
+/* Default: Dark theme */
+:root {
+  color-scheme: dark;
+}
+
+/* Automatically switch when device uses Light Mode */
+@media (prefers-color-scheme: light) {
+  :root {
+    color-scheme: light;
+  }
+
+  body,
+  .app {
+    background: #f7f7fc !important;
+    color: #242136 !important;
+  }
+
+  /* Landing page */
+  .navbar,
+  .footer {
+    border-color: #e7e5ef !important;
+  }
+
+  .nav-links,
+  .login-link,
+  .secondary-button,
+  .footer .brand {
+    color: #48445a !important;
+  }
+
+  .hero-description,
+  .section-heading p,
+  .feature-card p,
+  .step-card p,
+  .cta-card p {
+    color: #68647a !important;
+  }
+
+  .mobile-menu {
+    color: #29253a !important;
+  }
+
+  .feature-card,
+  .step-card,
+  .stat-card,
+  .subject-card,
+  .ai-tip {
+    background: #ffffff !important;
+    border-color: #e8e5f0 !important;
+    color: #29253a !important;
+  }
+
+  .dashboard-window,
+  .nav-links.open {
+    background: #ffffff !important;
+  }
+
+  .window-top,
+  .preview-sidebar {
+    border-color: #e8e5f0 !important;
+  }
+
+  .preview-heading h3,
+  .stat-card strong,
+  .ai-tip h4 {
+    color: #29253a !important;
+  }
+
+  .preview-welcome {
+    background: #f0eaff !important;
+  }
+
+  .floating-note {
+    background: #ffffff !important;
+    color: #29253a !important;
+    border-color: #e5def5 !important;
+  }
+
+  .cta-card {
+    background: linear-gradient(120deg, #f0eaff, #ffffff) !important;
+  }
+
+  /* Authentication pages */
+  .auth-page {
+    background:
+      radial-gradient(ellipse at 15% 30%, rgba(116,72,209,.10), transparent 38%),
+      radial-gradient(ellipse at 85% 70%, rgba(67,119,209,.08), transparent 35%),
+      #f7f7fc !important;
+    color: #29253a !important;
+  }
+
+  .auth-card {
+    background: #ffffff !important;
+    border-color: #e5def5 !important;
+    box-shadow: 0 25px 90px rgba(40,30,70,.10) !important;
+  }
+
+  .auth-heading h1,
+  .auth-logo {
+    color: #29253a !important;
+  }
+
+  .auth-heading p,
+  .auth-switch,
+  .auth-footer {
+    color: #716c80 !important;
+  }
+
+  .auth-form > label,
+  .auth-two-columns label,
+  .password-label label {
+    color: #393449 !important;
+  }
+
+  .auth-form input,
+  .auth-form select {
+    background: #f8f7fc !important;
+    border-color: #dedbe9 !important;
+    color: #29253a !important;
+  }
+
+  .auth-form input::placeholder {
+    color: #9993a8 !important;
+  }
+
+  /* Dashboard */
+  .dashboard-layout {
+    background: #f7f7fc !important;
+    color: #29253a !important;
+  }
+
+  .dashboard-sidebar {
+    background: #ffffff !important;
+    border-color: #e8e5ef !important;
+  }
+
+  .dashboard-brand {
+    color: #29253a !important;
+  }
+
+  .sidebar-label,
+  .sidebar-user small,
+  .task-row small,
+  .muted-note,
+  .empty-state p {
+    color: #777287 !important;
+  }
+
+  .dashboard-nav-item {
+    color: #625d73 !important;
+  }
+
+  .dashboard-nav-item:hover,
+  .dashboard-nav-item.active {
+    background: #f0eaff !important;
+    color: #7042c5 !important;
+  }
+
+  .sidebar-user {
+    border-color: #e8e5ef !important;
+  }
+
+  .sidebar-logout {
+    background: #f2eff9 !important;
+    color: #7042c5 !important;
+  }
+
+  .dashboard-topbar {
+    background: #ffffff !important;
+    border-color: #e8e5ef !important;
+    color: #29253a !important;
+  }
+
+  .dashboard-content-area {
+    color: #29253a !important;
+  }
+
+  .page-intro h1,
+  .panel h2,
+  .metric-card strong,
+  .content-card h3,
+  .task-row strong,
+  .subject-row strong,
+  .profile-details strong {
+    color: #29253a !important;
+  }
+
+  .page-intro p,
+  .panel-heading p,
+  .metric-card small,
+  .metric-card p,
+  .content-card p,
+  .profile-panel > p {
+    color: #716c80 !important;
+  }
+
+  .panel,
+  .chat-panel {
+    background: #ffffff !important;
+    border-color: #e8e5ef !important;
+    color: #29253a !important;
+  }
+
+  .metric-card,
+  .content-card,
+  .ai-tool-card {
+    background: #ffffff !important;
+    border-color: #e8e5ef !important;
+    color: #29253a !important;
+  }
+
+  .welcome-panel,
+  .twin-feature-panel {
+    background: linear-gradient(110deg, #eee7ff, #ffffff) !important;
+    border-color: #e2d8fa !important;
+  }
+
+  .welcome-panel h2,
+  .twin-feature-panel h2 {
+    color: #29253a !important;
+  }
+
+  .welcome-panel p,
+  .twin-feature-panel p {
+    color: #686178 !important;
+  }
+
+  .subject-row,
+  .task-row,
+  .card-footer {
+    border-color: #eae7f0 !important;
+  }
+
+  .inline-create input,
+  .form-panel input,
+  .form-panel textarea,
+  .chat-compose input,
+  .ai-workspace .form-panel select {
+    background: #f8f7fc !important;
+    border-color: #dedbe9 !important;
+    color: #29253a !important;
+  }
+
+  .chat-bubble p {
+    background: #f0eef7 !important;
+    color: #302b40 !important;
+  }
+
+  .chat-bubble.user p {
+    background: #7042c5 !important;
+    color: #ffffff !important;
+  }
+
+  .chat-markdown h1,
+  .chat-markdown h2,
+  .chat-markdown h3,
+  .chat-markdown h4,
+  .chat-markdown strong {
+    color: #29253a !important;
+  }
+
+  .chat-markdown pre,
+  .ai-result-content {
+    background: #f1eff7 !important;
+    border-color: #e1ddeb !important;
+    color: #302b40 !important;
+  }
+
+  .chat-markdown code {
+    background: #e8e4f1 !important;
+    color: #302b40 !important;
+  }
+
+  .chat-history-header,
+  .chat-history-list {
+    border-color: #e8e5ef !important;
+  }
+
+  .chat-history-item {
+    border-color: #dedbe9 !important;
+    color: #393449 !important;
+  }
+
+  .chat-history-item.active {
+    background: #f0eaff !important;
+  }
+
+  .quiz-options label {
+    color: #514c61 !important;
+    border-color: #dedbe9 !important;
+  }
+
+  .quiz-options label.selected {
+    background: #f0eaff !important;
+    color: #7042c5 !important;
+  }
+
+  .profile-details span {
+    color: #777287 !important;
+  }
+
+  .outline-action {
+    border-color: #dedbe9 !important;
+  }
+
+  /* Preserve readable text on gradient buttons */
+  .solid-action,
+  .auth-submit,
+  .nav-cta,
+  .primary-button {
+    color: #ffffff !important;
+  }
+}
